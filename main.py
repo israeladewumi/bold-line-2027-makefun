@@ -7,7 +7,11 @@ on 8 December 2026 at about 02:05Z: BTC $46,967, down 46.89%
 year to date after an early-December crash toward $41,000;
 stablecoin supply near $277.67bn on 1 Dec after passing $300bn
 in May 2026; Coinbase x402 past 160 million transactions by
-mid-2026, mostly USDC on Base and Solana.
+mid-2026, mostly USDC on Base and Solana. Spot Bitcoin ETFs
+lost $4.18bn over ten straight outflow days into early
+December, while listed miners announced over $70bn in AI and
+HPC contracts, so the call bets on agent settlement volume
+rather than on a price recovery.
 """
 
 import os
