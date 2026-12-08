@@ -51,6 +51,10 @@ def validate(text):
         raise ValueError("entry must not be only whitespace")
     if "\n" in text:
         raise ValueError("entry must stay on one line")
+    if not text.startswith("In 2027,"):
+        raise ValueError("entry must open as a 2027 prediction")
+    if text.count(".") != 1:
+        raise ValueError("entry must land as one sharp statement")
     for fragment in REQUIRED_FRAGMENTS:
         if fragment not in text:
             raise ValueError("entry is missing: " + fragment)
